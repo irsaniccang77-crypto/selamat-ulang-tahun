@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday My Cinta</title>
+
+<style>
+
+/* DASAR */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, serif;
+    background: #f8f4ed;
+    color: #625447;
+    text-align: center;
+}
+
+/* HALAMAN PEMBUKA */
+
+.pembuka {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.bunga {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.pembuka h1 {
+    font-size: 40px;
+    color: #9c7961;
+    margin: 10px;
+}
+
+.pembuka h2 {
+    color: #a78a72;
+}
+
+.pembuka p {
+    line-height: 1.8;
+    color: #8b7b6c;
+}
+
+/* TOMBOL */
+
+button {
+    background: #ad8971;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 12px 5px;
+}
+
+button:hover {
+    background: #89694f;
+}
+
+/* HALAMAN UTAMA */
+
+#utama {
+    display: none;
+    max-width: 750px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.judul {
+    font-size: 32px;
+    color: #9c7961;
+}
+
+.subjudul {
+    color: #a38e7d;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* GALERI FOTO */
+
+.galeri {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.galeri img {
+    width: 190px;
+    height: 230px;
+    object-fit: cover;
+    padding: 7px;
+    background: white;
+    border: 1px solid #e7dace;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px #00000010;
+}
+
+/* SURAT */
+
+.surat {
+    background: #fffdf9;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #eadfd2;
+    text-align: left;
+    line-height: 1.9;
+    margin-top: 30px;
+}
+
+.surat h2 {
+    text-align: center;
+    color: #a17d64;
+}
+
+.surat p {
+    font-size: 15px;
+}
+
+/* MUSIK */
+
+.musik {
+    margin: 30px 0;
+}
+
+/* PESAN KEJUTAN */
+
+#kejutan {
+    display: none;
+    background: #fffdf9;
+    border: 1px solid #eadfd2;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 40px;
+    padding-bottom: 25px;
+    font-size: 13px;
+    color: #a38e7d;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 500px) {
+
+    .pembuka h1 {
+        font-size: 30px;
+    }
+
+    .galeri img {
+        width: 135px;
+        height: 175px;
+    }
+
+    .surat {
+        padding: 20px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- HALAMAN PEMBUKA -->
+
+<div class="pembuka" id="pembuka">
+
+    <div class="bunga">🤎 🌷 🤎</div>
+
+    <p>A little something for you...</p>
+
+    <h1>Happy Birthday</h1>
+
+    <h2>My Cinta ♡</h2>
+
+    <p>
+        Ada sesuatu yang ingin aku berikan
+        untuk seseorang yang sangat spesial.
+        <br>
+        Semoga kamu suka yaa.
+    </p>
+
+    <button onclick="bukaSurat()">
+        Buka Surat ♡
+    </button>
+
+</div>
+
+
+<!-- HALAMAN UTAMA -->
+
+<div id="utama">
+
+    <p class="subjudul">
+        A SPECIAL DAY FOR YOU
+    </p>
+
+    <h1 class="judul">
+        Happy Birthday, Serliana!
+    </h1>
+
+    <p class="subjudul">
+        08 December 2026
+    </p>
+
+    <p>
+        Hari ini adalah hari spesial untuk
+        seseorang yang punya tempat di hatiku. ♡
+    </p>
+
+
+    <!-- GALERI FOTO -->
+
+    <h2>Little Memories 📷</h2>
+
+    <p class="subjudul">
+        Beberapa foto dari seseorang yang istimewa.
+    </p>
+
+    <div class="galeri">
+
+        <img src="foto1.jpeg" alt="Foto Cinta 1">
+
+        <img src="foto2.jpeg" alt="Foto Cinta 2">
+
+        <img src="foto3.jpeg" alt="Foto Cinta 3">
+
+    </div>
+
+
+    <!-- SURAT ULANG TAHUN -->
+
+    <div class="surat">
+
+        <h2>Dear Cinta, ♡</h2>
+
+        <p>
+            Selamat ulang tahun, Serliana.
+        </p>
+
+        <p>
+            Hari ini adalah hari istimewamu.
+            Aku berharap di usia yang baru ini,
+            kamu selalu diberikan kesehatan,
+            kebahagiaan, dan banyak hal baik.
+        </p>
+
+        <p>
+            Terima kasih sudah hadir dan menjadi
+            bagian dari cerita hidupku.
+            Mungkin aku tidak selalu bisa memberikan
+            hal yang sempurna, tetapi aku akan selalu
+            berusaha memberikan yang terbaik.
+        </p>
+
+        <p>
+            Jangan lupa tersenyum, jangan terlalu
+            sering bersedih, dan jangan pernah
+            meragukan betapa berharganya dirimu.
+        </p>
+
+        <p>
+            Semoga semua doa dan impianmu
+            satu per satu menjadi kenyataan.
+        </p>
+
+        <p>
+            Sekali lagi, happy birthday, Cinta!
+            Tetap jadi Serliana yang aku kenal.
+        </p>
+
+        <p>
+            With love, ♡
+            <br>
+            Someone who loves you.
+        </p>
+
+    </div>
+
+
+    <!-- MUSIK -->
+
+    <div class="musik">
+
+        <p>♫ Shape of My Heart</p>
+
+        <audio id="lagu" loop>
+
+            <source src="lagu.mpeg" type="audio/mpeg">
+
+        </audio>
+
+        <button onclick="putarMusik()" id="tombolMusik">
+            ▶ Play Music
+        </button>
+
+    </div>
+
+
+    <!-- KEJUTAN -->
+
+    <h2>One More Thing... ♡</h2>
+
+    <p>
+        Masih ada satu pesan kecil untuk kamu.
+    </p>
+
+    <button onclick="bukaKejutan()">
+        Klik di sini 🤎
+    </button>
+
+    <div id="kejutan">
+
+        <h3>For My Favorite Person 🌷</h3>
+
+        <p>
+            Kalau aku boleh meminta satu hal,
+            
+            di perjalanan yang panjang ini jangan jadi milik siapapun dulu ya.
+        </p>
+
+        <p>
+            Thank you for being you.
+            I Love You, Cinta! ♡
+        </p>
+
+    </div>
+
+
+    <!-- PENUTUP -->
+
+    <footer>
+
+        Made with love, just for you.
+
+        <br><br>
+
+        08 December 2026 🤎
+
+    </footer>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+
+// MEMBUKA SURAT DAN MEMUTAR MUSIK
+
+function bukaSurat() {
+
+    document.getElementById("pembuka").style.display = "none";
+
+    document.getElementById("utama").style.display = "block";
+
+    let lagu = document.getElementById("lagu");
+
+    lagu.volume = 0.5;
+
+    lagu.play().then(function() {
+
+        document.getElementById("tombolMusik").innerHTML =
+        "⏸ Pause Music";
+
+    }).catch(function() {
+
+        alert("Musik belum bisa diputar. Silakan tekan Play Music.");
+
+    });
+
+    window.scrollTo(0, 0);
+
+}
+
+
+// TOMBOL PLAY DAN PAUSE MUSIK
+
+function putarMusik() {
+
+    let lagu = document.getElementById("lagu");
+
+    let tombol = document.getElementById("tombolMusik");
+
+    if (lagu.paused) {
+
+        lagu.play().then(function() {
+
+            tombol.innerHTML = "⏸ Pause Music";
+
+        }).catch(function() {
+
+            alert("Musik belum bisa diputar.");
+
+        });
+
+    } else {
+
+        lagu.pause();
+
+        tombol.innerHTML = "▶ Play Music";
+
+    }
+
+}
+
+
+// MEMBUKA PESAN KEJUTAN
+
+function bukaKejutan() {
+
+    let pesan = document.getElementById("kejutan");
+
+    if (pesan.style.display === "block") {
+
+        pesan.style.display = "none";
+
+    } else {
+
+        pesan.style.display = "block";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
